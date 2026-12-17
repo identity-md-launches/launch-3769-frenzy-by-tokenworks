@@ -1,0 +1,24 @@
+{
+  "kind": "custom_token",
+  "token": {
+    "contract": "FrenzyToken",
+    "name": "Frenzy by TokenWorks",
+    "symbol": "FRENZY",
+    "decimals": 18,
+    "constructorArgs": [],
+    "totalSupply": "1000000000000000000000000000"
+  },
+  "contracts": [],
+  "pool": {
+    "pairedCurrency": "0x0000000000000000000000000000000000000000",
+    "fee": 12500,
+    "tickSpacing": 60,
+    "initialPrice": "79228162514264337593543950336"
+  },
+  "economics": {
+    "poolBps": 8000,
+    "initialMarketCapWei": "10000000000000000000",
+    "remainderTo": "0xf59a229dcddb621246998285da1b3c35127ff95f"
+  },
+  "notes": "FrenzyToken (src/FrenzyToken.sol) is Frenzy by TokenWorks (FRENZY), a fixed-supply ERC-20 built on OpenZeppelin Contracts v5.1.0 ERC20, unmodified. Its constructor takes no arguments and mints INITIAL_SUPPLY = 1,000,000,000 FRENZY at 18 decimals (1000000000000000000000000000 minor units) once to msg.sender, which in this launch is the factory. Nothing can mint more and there is no burn function, so the supply never changes. Transfers move exactly the amount sent: no fee, tax, burn, reflection, limit or hook, and no address is treated differently, so the factory, the pool manager and the distributor need no exemption and the token does not reference them. There is no owner, pause, blacklist, freeze, seizure, proxy or upgrade path, and nothing to configure after launch. IMAGE_URI is an informational constant holding the requester's token image by IPFS content id (ipfs://bafybeih353f2tznzddfpg6adj5xq3walyvsqmgy2d42zj3vtodlaboyvzq); nothing on chain reads it. The launch has no application contracts and makes no initialization calls. The pool pairs with native ETH; pool.initialPrice is provenance only, the deployer derives the opening price from economics.initialMarketCapWei and the supply. Built with solc 0.8.26, optimizer 200 runs, evm_version cancun, bytecode_hash none."
+}
